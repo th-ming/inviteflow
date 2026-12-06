@@ -10,5 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping API health
+        env:
+          API_BASE: ${{ secrets.API_BASE || 'https://inviteflow-api2.onrender.com' }}
         run: |
-          curl --fail --silent --show-error "${{ secrets.API_BASE }}/api/health"
+          curl --fail --silent --show-error --retry 3 --retry-delay 20 --max-time 90 "$API_BASE/api/health"
