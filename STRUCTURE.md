@@ -8,8 +8,7 @@ inviteflow/
 ├── STRUCTURE.md           bản đồ này
 ├── .env.example           mẫu biến môi trường BE
 ├── .gitignore
-├── firebase.json          cấu hình Firebase Hosting
-├── .github/workflows/     deploy FE + keep-alive API
+├── .github/workflows/     keep-alive API (giữ Render free ấm)
 ├── frontend/
 │   └── public/            FE tĩnh, Render static site trỏ vào đây
 │       ├── index.html     câu hỏi mở đầu, ảnh mèo
@@ -40,7 +39,6 @@ inviteflow/
 │   └── README.md          schema node, rules, backup
 ├── scripts/
 │   ├── set-domain.ps1     thay YOUR_PROJECT + YOUR_API_HOST
-│   ├── deploy-fe.ps1      deploy FE qua Firebase token (không dùng)
 │   ├── backup.ps1         xuất content + responses qua /api/export
 │   └── build.ps1          fmt + test + clippy + release build
 └── docs/
